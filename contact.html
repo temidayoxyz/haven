@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Haven Community Garden</title>
+  <meta name="description" content="Join the waiting list, ask about volunteering, or send the garden a letter — Haven, Feijenoord, Rotterdam." />
+  <meta property="og:title" content="Contact — Haven Community Garden" />
+  <meta property="og:image" content="/haven/og-image.svg" />
+  <link rel="icon" type="image/svg+xml" href="/haven/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lustria&family=Epilogue:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header id="site-header" data-page="contact"></header>
+
+  <main>
+    <section class="page-hero page-hero-contact">
+      <p class="kicker">Contact</p>
+      <h1>Write to<br /><em>the shed.</em></h1>
+      <p class="lede">Waiting list, volunteering, compost questions — or a letter to the chickens. Everything reaches the shed, and the shed answers within a week.</p>
+    </section>
+
+    <section class="contact-grid section">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic">
+            <option>Join the waiting list</option>
+            <option>Volunteer with the crew</option>
+            <option>Sunday visit</option>
+            <option>Compost question</option>
+            <option>A letter to the chickens</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-leaf" type="submit">Send to the shed</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="contact-side">
+        <div class="side-card">
+          <p class="kicker">The garden</p>
+          <p><strong>Haven volkstuin</strong><br />Binnenhavenweg 8<br />3077 Rotterdam, Netherlands</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Find us</p>
+          <p><strong>Sundays</strong> 10:00–13:00, open to all<br /><strong>Shed</strong> daily, volunteers inside<br /><strong>Tram</strong> 4 to Binnenhaven, 5 min walk</p>
+        </div>
+        <div class="side-card">
+          <p class="kicker">Write</p>
+          <p><a href="mailto:post@haventuin.nl">post@haventuin.nl</a><br /><a href="tel:+31104682710">+31 10 468 27 10</a></p>
+        </div>
+        <div class="side-card side-card-img">
+          <img src="/haven/img/veg-basket.jpg" alt="A basket filled with fresh vegetables" />
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>

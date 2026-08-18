@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#4E6B3A"/>
+  <path d="M0 630 L0 470 Q300 420 600 460 T1200 440 L1200 630 Z" fill="#3A5130"/>
+  <path d="M0 470 Q300 420 600 460 T1200 440" stroke="#F4EFE3" stroke-width="2" fill="none" opacity="0.4"/>
+  <circle cx="180" cy="260" r="90" fill="#6B4F35"/>
+  <path d="M180 190 Q200 240 190 280 Q220 260 250 285 Q215 300 195 285 Q175 310 140 290 Q160 265 175 265 Q160 235 180 190 Z" fill="#F4EFE3"/>
+  <text x="330" y="290" font-family="Georgia, serif" font-size="150" fill="#F4EFE3">Haven</text>
+  <text x="332" y="355" font-family="Georgia, serif" font-size="42" font-style="italic" fill="#F0A77E">grow dinner, grow neighbours</text>
+  <text x="332" y="445" font-family="Arial, sans-serif" font-size="25" fill="#F0A77E" letter-spacing="6">COMMUNITY GARDEN · ROTTERDAM · SINCE 1986</text>
+  <text x="332" y="510" font-family="Arial, sans-serif" font-size="21" fill="#E9E1CF">84 plots · one greenhouse · six chickens with names</text>
+</svg>
