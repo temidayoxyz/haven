@@ -787,6 +787,90 @@ h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 .footer-bottom .grow { color: var(--tomato); font-weight: 700; }
 
+/* ── Homepage hero: plot-grid (047 only; .haven-hero exists only in index.html) ── */
+
+.haven-hero {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  grid-template-areas: 'content harvest' 'media media';
+  column-gap: 3rem;
+  background: var(--sky);
+  overflow: visible;
+}
+
+.haven-hero .hero-content {
+  grid-area: content;
+  padding: 8.5rem 0 3rem max(2rem, calc((100vw - 1240px) / 2 + 2rem));
+  max-width: 860px;
+  margin: 0;
+  justify-self: stretch;
+}
+
+.haven-hero .hero-content h1 { color: var(--leaf-deep); }
+
+.haven-hero .hero-content .lede {
+  color: var(--ink-soft);
+  max-width: 58ch;
+}
+
+.haven-hero .hero-harvest {
+  grid-area: harvest;
+  position: static;
+  transform: none;
+  box-shadow: none;
+  min-width: 0;
+  align-self: start;
+  margin: 8.5rem max(2rem, calc((100vw - 1240px) / 2 + 2rem)) 0 0;
+  background: transparent;
+  border-top: 1px solid var(--line);
+  padding: 1.1rem 0 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.haven-hero .hero-harvest .harvest-item {
+  display: block;
+  padding: 0.55rem 0;
+  font-size: 0.95rem;
+}
+
+.haven-hero .hero-media {
+  position: static;
+  grid-area: media;
+  z-index: auto;
+  height: clamp(260px, 38svh, 400px);
+}
+
+.haven-hero .hero-media img {
+  animation: none;
+  filter: saturate(1.05);
+}
+
+.haven-hero .hero-media::after { display: none; }
+
+@media (max-width: 980px) {
+  .haven-hero { grid-template-columns: minmax(0, 1fr) 260px; column-gap: 2rem; }
+}
+
+/* Header CTA label over the light homepage top (homepage only). */
+body:has(.haven-hero) #site-header .nav-cta .btn { color: var(--sky); }
+
+@media (max-width: 820px) {
+  .haven-hero {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'content' 'harvest' 'media';
+    column-gap: 0;
+  }
+  .haven-hero .hero-content { padding: 7.5rem 1.25rem 0; }
+  .haven-hero .hero-harvest {
+    display: grid;
+    margin: 2.2rem 1.25rem 0;
+    padding-top: 1rem;
+  }
+  .haven-hero .hero-media { height: 240px; margin-top: 2.2rem; }
+}
+
 /* ── Reduced motion ── */
 
 @media (prefers-reduced-motion: reduce) {
